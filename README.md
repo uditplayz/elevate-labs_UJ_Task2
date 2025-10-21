@@ -18,5 +18,7 @@ Terminal access afer connecting to SSH -
 <br />
 VM CONFIGURATION:
 This VM has been configured to boot 'Ubuntu 25.04 OS' using 'E2-micro' setup in 'us-central1 region'.
+
 http and https have been enabled in firewall for better access.
+
 I chose us-central1 region even though asia-south1 (mumbai) would have been closer because it costs less
